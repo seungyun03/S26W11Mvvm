@@ -8,12 +8,32 @@
 import SwiftUI
 
 struct ContentView: View {
+    
+    @State private var viewmodel = CounterViewModel()
+    
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        VStack(spacing: 30) {
+            Text("\(viewmodel.count)").font(.system(
+                size: 100,
+                weight: .bold,
+                design: .rounded)
+            )
+            HStack(spacing: 30){
+                Button
+                {
+                    viewmodel.decrement()
+                } label: {
+                    Image(systemName: "minus.circle.fill").font(.largeTitle)
+                }.tint(.red)
+                
+                Button
+                {
+                    viewmodel.increment()
+                } label: {
+                    Image(systemName: "plus.circle.fill").font(.largeTitle)
+                }.tint(.green)
+               
+            }
         }
         .padding()
     }
@@ -22,3 +42,4 @@ struct ContentView: View {
 #Preview {
     ContentView()
 }
+

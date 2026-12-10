@@ -11,7 +11,21 @@
     ],
   },
   "files": [
-    { "kind": "folder", "path": "S26W11Mvvm", "target-membership": [ "S26W11Mvvm" ] },
+    {
+      "kind": "folder",
+      "path": "S26W11Mvvm",
+      "target-membership": [
+        "S26W11Mvvm",
+      ],
+      "membership-exceptions": [
+        {
+          "target": "S26W11Mvvm",
+          "exclusions": [
+            "Untitled.swift",
+          ],
+        },
+      ],
+    },
     { "kind": "folder", "path": "S26W11MvvmTests", "target-membership": [ "S26W11MvvmTests" ] },
     { "kind": "folder", "path": "S26W11MvvmUITests", "target-membership": [ "S26W11MvvmUITests" ] },
     {
